@@ -1,0 +1,108 @@
+@font-face{font-family:SUIT;src:url(https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#131311;--line:#34332e;--text:#f3f0e7;--dim:#aaa698;--note:#e9b84a;--ink:#1d1808;--bad:#ff8f73}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:400 17px/1.6 SUIT,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+a{color:inherit;text-underline-offset:.2em;text-decoration-color:#77725f}
+a:hover{text-decoration-color:var(--note)}
+:focus-visible{outline:3px solid var(--note);outline-offset:3px}
+h1,h2,h3,p,ol,ul{margin:0;padding:0}
+main,header,footer{max-width:1240px;margin:0 auto;padding:0 24px}
+header{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 28px;padding-top:22px;padding-bottom:22px}
+header a{text-decoration:none;color:var(--dim);font-size:15px;padding:8px 0}
+header a:hover{color:var(--text)}
+header .home{color:var(--text);font-weight:800;font-size:19px;margin-right:auto}
+#saved{border-bottom:1px solid var(--line);border-top:1px solid var(--line);padding:12px 0;margin-bottom:8px}
+#saved b{color:var(--note)}
+
+/* 문장이 곧 입력칸이다 */
+#ask{padding:26px 0 30px}
+#ask h1{font-weight:800;font-size:clamp(33px,4.75vw,60px);line-height:1.32;letter-spacing:-.035em}
+#won{color:var(--note);white-space:nowrap}
+#ask select{appearance:none;field-sizing:content;font:inherit;letter-spacing:inherit;color:inherit;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.500l5 5 5-5' fill='none' stroke='%23e9b84a' stroke-width='2'/%3E%3C/svg%3E") no-repeat right .1em center/.36em;border:0;border-bottom:3px solid var(--note);border-radius:0;padding:0 .62em 0 .04em;cursor:pointer;max-width:100%;text-overflow:ellipsis}
+#ask select:hover{background-color:#26251f}
+#ask .lead{margin-top:14px;font-size:clamp(17px,1.7vw,20px);color:var(--dim)}
+#ask option{font-size:17px;background:#1f1e1a;color:var(--text);letter-spacing:0}
+#ask .pc{margin-top:10px;font-size:clamp(18px,2vw,23px);color:var(--dim)}
+#ask .pc select{color:var(--text);border-bottom-width:2px;min-height:44px}
+.slide{display:flex;align-items:center;gap:16px;margin-top:20px;color:var(--dim);font-size:15px;white-space:nowrap}
+input[type=range]{flex:1;min-width:0;height:44px;margin:0;accent-color:var(--note);cursor:pointer}
+
+/* 예산 막대: 칸의 너비가 곧 그 게임이 쓰는 돈 */
+.bar{display:flex;gap:3px;height:clamp(260px,34vw,400px)}
+.seg{flex:var(--p) 1 0;min-width:74px;position:relative;background:#2a2923 var(--t) center/cover;text-decoration:none;overflow:hidden;display:flex;align-items:flex-end;transition:flex .35s ease}
+.seg span{width:100%;padding:70px 14px 14px;background:linear-gradient(#13131100,#131311f0 62%);line-height:1.3}
+.seg b{display:block;font-weight:700;font-size:16px}
+.seg i{font-style:normal;color:var(--note);font-weight:700;font-size:16px;white-space:nowrap}
+.seg:hover span{background:linear-gradient(#13131100,#131311 55%)}
+.rest{background:none;border:1px dashed #6b6757;min-width:0;container-type:inline-size}
+@container (max-width:64px){.rest span{display:none}}
+.rest span{padding:10px;background:none}
+.rest i{color:var(--dim);font-weight:500;font-size:14px;white-space:normal}
+.sum{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:baseline;padding:18px 0 22px;color:var(--dim)}
+.sum b{color:var(--text);font-size:27px;font-weight:800;letter-spacing:-.02em}
+.sum .over{color:var(--bad)}
+.none{border:1px dashed #6b6757;padding:44px 24px}
+.none p+p{color:var(--dim);margin-top:6px}
+
+.tools{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:26px}
+button,.buy{font:inherit;font-size:15px;font-weight:600;min-height:44px;padding:9px 16px;border:1px solid #5a574a;border-radius:4px;background:none;color:var(--text);cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button:hover{border-color:var(--text)}
+button:disabled{opacity:.45;cursor:default}
+.tools button:first-child,.buy{background:var(--note);border-color:var(--note);color:var(--ink);font-weight:700}
+.tools button:first-child:hover,.buy:hover{background:#f7cd6c}
+#note{outline:0}
+#note:not(:empty){position:sticky;bottom:12px;z-index:1;margin-top:12px;padding:13px 18px;background:var(--text);color:var(--ink);font-weight:600;border-radius:4px}
+
+.list{list-style:none;border-top:1px solid var(--line)}
+.list li{display:grid;grid-template-columns:184px minmax(0,1fr) auto;grid-template-areas:"img what cost" "img act act";gap:8px 24px;padding:22px 0;border-bottom:1px solid var(--line);scroll-margin-top:16px}
+.list img{grid-area:img;width:100%;height:auto;display:block}
+.what{grid-area:what}.cost{grid-area:cost;text-align:right}.act{grid-area:act;display:flex;flex-wrap:wrap;gap:8px}
+.what h3{font-size:21px;line-height:1.35;font-weight:700}.what h3 a{text-decoration:none}.what h3 a:hover{text-decoration:underline}
+.what p{color:var(--dim);font-size:16px}
+.cost b{display:block;font-size:22px;font-weight:800;white-space:nowrap}.cost s{color:var(--dim)}.cost em{display:block;font-style:normal;color:var(--note);font-size:14px}
+.act button{color:var(--dim);border-color:transparent;padding:9px 10px;font-weight:500}
+.act button:hover{color:var(--text);border-color:#5a574a}
+.act [aria-pressed=true]{color:var(--note);border-color:var(--note)}
+.free{padding:20px 0;color:var(--dim)}.free b{color:var(--text);margin-right:8px}
+
+section{padding:64px 0 0}
+h2{font-size:clamp(25px,3.2vw,38px);line-height:1.32;letter-spacing:-.025em;font-weight:800;max-width:24em}
+section>p{color:var(--dim);max-width:44em;margin-top:10px}
+.found{list-style:none;margin-top:26px;border-top:1px solid var(--line)}
+.found li{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,5fr);gap:4px 24px;padding:13px 0;border-bottom:1px solid var(--line)}
+.found b{font-weight:700}.found .why{color:var(--bad)}.found small{font-size:15px;color:var(--dim)}
+.more{margin-top:18px}
+.links{list-style:none;columns:2;margin-top:22px}
+.links a{display:block;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;break-inside:avoid}
+.links a:hover{color:var(--note)}
+.page{padding-top:20px}.page h1{font-size:clamp(31px,4.8vw,56px);line-height:1.22;letter-spacing:-.03em;font-weight:800}
+.page .lead{color:var(--dim);font-size:19px;margin-top:12px;max-width:42em}
+.game{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:36px;align-items:center;margin-top:28px}
+.game img{width:100%;height:auto;display:block}
+.game dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 20px}.game dt{color:var(--dim)}.game dd{margin:0;font-weight:600}
+.game .act{margin-top:22px}.game .act a:not(.buy){padding:9px 10px;min-height:44px}
+footer{margin-top:84px;padding-top:26px;padding-bottom:56px;border-top:1px solid var(--line);color:var(--dim);font-size:15px}
+footer p+p{margin-top:8px}footer .src{color:var(--text);font-weight:700}
+
+@media (max-width:720px){
+  main,header,footer{padding-left:18px;padding-right:18px}
+  header{padding-top:12px;padding-bottom:8px;gap:0 20px}
+  header .home{width:100%}
+  #ask{padding:12px 0 18px}
+  /* 휴대폰에서는 막대를 세운다: 칸의 높이가 돈 */
+  .bar{flex-direction:column;height:auto}
+  .seg{flex:none;width:100%;min-width:0;height:calc(54px + var(--p) * .0105px);background-image:var(--w);background-position:center 32%}
+  .seg span{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:26px 14px 10px}
+  .seg i{font-size:17px}
+  .rest{height:auto}.rest span{padding:9px 14px}
+  .tools button{flex:1 1 44%}.tools [data-tool=undo]{flex-basis:100%}
+  .list li{grid-template-columns:104px minmax(0,1fr);grid-template-areas:"img what" "cost cost" "act act";gap:10px 14px}
+  .what h3{font-size:18px}.what p{font-size:15px}
+  .cost{text-align:left;display:flex;flex-wrap:wrap;gap:0 10px;align-items:baseline}
+  .act .buy{flex:1 1 100%}.act button{flex:1 1 28%;border-color:var(--line);padding:9px 4px}
+  section{padding-top:52px}
+  .found li{grid-template-columns:1fr}.links{columns:1}.game{grid-template-columns:1fr;gap:20px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}

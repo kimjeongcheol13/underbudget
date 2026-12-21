@@ -1,0 +1,11 @@
+{
+  "name": "underbudget",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "genrank": "node scripts/genrank.mjs",
+    "steam": "node scripts/steam.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test"
+  }
+}

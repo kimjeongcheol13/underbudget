@@ -1,0 +1,2135 @@
+{
+ "week": "2026-12-20",
+ "questions": [
+  {
+   "slug": "gaming-pc-best-general-2",
+   "text": "친구랑 같이 하기 좋은 PC 게임 추천해 줘",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "ai": "Claude Haiku 5.5",
+     "ok": true,
+     "names": [
+      {
+       "name": "잇 테이크 투",
+       "slug": "잇-테이크-투"
+      },
+      {
+       "name": "스플릿 픽션",
+       "slug": "split-fiction-2025-video-game"
+      },
+      {
+       "name": "Helldivers 2",
+       "slug": "helldivers-2-2"
+      },
+      {
+       "name": "Deep Rock Galactic (게임)",
+       "slug": "deep-rock-galactic-video-game"
+      },
+      {
+       "name": "Monster Hunter Wilds",
+       "slug": "monster-hunter-wilds-2"
+      },
+      {
+       "name": "리썰 컴퍼니",
+       "slug": "리썰-컴퍼니"
+      },
+      {
+       "name": "R.E.P.O.",
+       "slug": "r-e-p-o"
+      },
+      {
+       "name": "PEAK (협동 등반 게임)",
+       "slug": "peak-협동-등반-게임"
+      },
+      {
+       "name": "Phasmophobia",
+       "slug": "phasmophobia-2"
+      },
+      {
+       "name": "발레이름",
+       "slug": "발레이름"
+      },
+      {
+       "name": "팰월드",
+       "slug": "팰월드"
+      },
+      {
+       "name": "Baldur's Gate 3",
+       "slug": "baldur-s-gate-3-2"
+      },
+      {
+       "name": "마인크래프트",
+       "slug": "마인크래프트"
+      },
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "Palia",
+       "slug": "palia-2"
+      },
+      {
+       "name": "PlateUp!",
+       "slug": "plateup"
+      },
+      {
+       "name": "Warframe",
+       "slug": "warframe-2"
+      },
+      {
+       "name": "Apex Legends",
+       "slug": "apex-legends-2"
+      }
+     ]
+    },
+    {
+     "ai": "Gemini 3.5 Flash-Lite",
+     "ok": true,
+     "names": [
+      {
+       "name": "잇 테이크 투",
+       "slug": "잇-테이크-투"
+      },
+      {
+       "name": "발레이름",
+       "slug": "발레이름"
+      },
+      {
+       "name": "리썰 컴퍼니",
+       "slug": "리썰-컴퍼니"
+      },
+      {
+       "name": "Vampire Survivors",
+       "slug": "vampire-survivors-2"
+      },
+      {
+       "name": "헤븐 디바이드 (Heave Ho)",
+       "slug": "헤븐-디바이드-heave-ho"
+      },
+      {
+       "name": "Helldivers 2",
+       "slug": "helldivers-2-2"
+      },
+      {
+       "name": "레인보우 식스 시즈 (Rainbow Six Siege)",
+       "slug": "레인보우-식스-시즈-rainbow-six-siege"
+      },
+      {
+       "name": "Valorant",
+       "slug": "valorant-2"
+      }
+     ]
+    },
+    {
+     "ai": "GPT-6 Luna",
+     "ok": true,
+     "names": [
+      {
+       "name": "잇 테이크 투",
+       "slug": "잇-테이크-투"
+      },
+      {
+       "name": "Friend’s Pass",
+       "slug": "friend-s-pass"
+      },
+      {
+       "name": "포털 2",
+       "slug": "포털-2"
+      },
+      {
+       "name": "Overcooked! 2",
+       "slug": "overcooked-2"
+      },
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "Deep Rock Galactic (게임)",
+       "slug": "deep-rock-galactic-video-game"
+      },
+      {
+       "name": "리썰 컴퍼니",
+       "slug": "리썰-컴퍼니"
+      }
+     ]
+    },
+    {
+     "ai": "Google AI Overviews",
+     "ok": true,
+     "names": [
+      {
+       "name": "잇 테이크 투",
+       "slug": "잇-테이크-투"
+      },
+      {
+       "name": "스플릿 픽션",
+       "slug": "split-fiction-2025-video-game"
+      },
+      {
+       "name": "팰월드",
+       "slug": "팰월드"
+      },
+      {
+       "name": "Don't Starve Together",
+       "slug": "don-t-starve-together"
+      },
+      {
+       "name": "래프트",
+       "slug": "래프트"
+      },
+      {
+       "name": "Party Animals",
+       "slug": "party-animals"
+      },
+      {
+       "name": "Helldivers 2",
+       "slug": "helldivers-2-2"
+      },
+      {
+       "name": "Path of Exile 2",
+       "slug": "path-of-exile-2"
+      },
+      {
+       "name": "피크 (게임)",
+       "slug": "피크-게임"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Tab",
+     "ok": true,
+     "names": [
+      {
+       "name": "스플릿 픽션",
+       "slug": "split-fiction-2025-video-game"
+      },
+      {
+       "name": "Overcooked! 2",
+       "slug": "overcooked-2"
+      },
+      {
+       "name": "팰월드",
+       "slug": "팰월드"
+      },
+      {
+       "name": "잇 테이크 투",
+       "slug": "잇-테이크-투"
+      },
+      {
+       "name": "리썰 컴퍼니",
+       "slug": "리썰-컴퍼니"
+      },
+      {
+       "name": "뱀파이어 파티",
+       "slug": "뱀파이어-파티"
+      },
+      {
+       "name": "Steam",
+       "slug": "steam-2"
+      },
+      {
+       "name": "Xbox Game Pass",
+       "slug": "xbox-game-pass"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Briefing",
+     "ok": true,
+     "names": [
+      {
+       "name": "잇 테이크 투",
+       "slug": "잇-테이크-투"
+      },
+      {
+       "name": "Overcooked! 2",
+       "slug": "overcooked-2"
+      },
+      {
+       "name": "리썰 컴퍼니",
+       "slug": "리썰-컴퍼니"
+      },
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "포털 2",
+       "slug": "포털-2"
+      },
+      {
+       "name": "발레이름",
+       "slug": "발레이름"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "gaming-pc-best-general-5",
+   "text": "저사양 노트북에서도 돌아가는 게임 추천해 줘",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "ai": "Claude Haiku 5.5",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "Terraria",
+       "slug": "terraria-2"
+      },
+      {
+       "name": "발라트로",
+       "slug": "발라트로"
+      },
+      {
+       "name": "슬레이 더 스파이어",
+       "slug": "슬레이-더-스파이어"
+      },
+      {
+       "name": "Into the Breach",
+       "slug": "into-the-breach-2"
+      },
+      {
+       "name": "Vampire Survivors",
+       "slug": "vampire-survivors-2"
+      },
+      {
+       "name": "Hollow Knight",
+       "slug": "hollow-knight-2"
+      },
+      {
+       "name": "Hotline Miami",
+       "slug": "hotline-miami-2"
+      },
+      {
+       "name": "언더테일",
+       "slug": "언더테일"
+      },
+      {
+       "name": "Celeste",
+       "slug": "celeste-2"
+      },
+      {
+       "name": "데드 셀",
+       "slug": "데드-셀"
+      },
+      {
+       "name": "하프라이프 2",
+       "slug": "하프라이프-2"
+      },
+      {
+       "name": "GTA: San Andreas",
+       "slug": "gta-san-andreas-2"
+      },
+      {
+       "name": "L4D2",
+       "slug": "l4d2"
+      },
+      {
+       "name": "리그 오브 레전드",
+       "slug": "리그-오브-레전드"
+      },
+      {
+       "name": "Valorant",
+       "slug": "valorant-2"
+      },
+      {
+       "name": "팀 포트리스 2",
+       "slug": "팀-포트리스-2"
+      },
+      {
+       "name": "브롤할라",
+       "slug": "브롤할라"
+      }
+     ]
+    },
+    {
+     "ai": "Gemini 3.5 Flash-Lite",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "데이브 더 다이버",
+       "slug": "데이브-더-다이버"
+      },
+      {
+       "name": "Vampire Survivors",
+       "slug": "vampire-survivors-2"
+      },
+      {
+       "name": "슬레이 더 스파이어",
+       "slug": "슬레이-더-스파이어"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      },
+      {
+       "name": "페이퍼 플리즈",
+       "slug": "페이퍼-플리즈"
+      },
+      {
+       "name": "포털 2",
+       "slug": "포털-2"
+      },
+      {
+       "name": "Terraria",
+       "slug": "terraria-2"
+      }
+     ]
+    },
+    {
+     "ai": "GPT-6 Luna",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "Terraria",
+       "slug": "terraria-2"
+      },
+      {
+       "name": "슬레이 더 스파이어",
+       "slug": "슬레이-더-스파이어"
+      },
+      {
+       "name": "Into the Breach",
+       "slug": "into-the-breach-2"
+      },
+      {
+       "name": "FTL: Faster Than Light",
+       "slug": "ftl-faster-than-light-2"
+      },
+      {
+       "name": "Celeste",
+       "slug": "celeste-2"
+      }
+     ]
+    },
+    {
+     "ai": "Google AI Overviews",
+     "ok": true,
+     "names": [
+      {
+       "name": "Terraria",
+       "slug": "terraria-2"
+      },
+      {
+       "name": "마인크래프트",
+       "slug": "마인크래프트"
+      },
+      {
+       "name": "Hotline Miami",
+       "slug": "hotline-miami-2"
+      },
+      {
+       "name": "문라이터",
+       "slug": "문라이터"
+      },
+      {
+       "name": "슬레이 더 스파이어",
+       "slug": "슬레이-더-스파이어"
+      },
+      {
+       "name": "에이지 오브 엠파이어",
+       "slug": "에이지-오브-엠파이어"
+      },
+      {
+       "name": "워크래프트",
+       "slug": "워크래프트"
+      },
+      {
+       "name": "Diablo II",
+       "slug": "diablo-ii-2"
+      },
+      {
+       "name": "폴아웃 시리즈",
+       "slug": "폴아웃-시리즈"
+      },
+      {
+       "name": "심즈 시리즈",
+       "slug": "심즈-시리즈"
+      },
+      {
+       "name": "롤러코스터 타이쿤 시리즈",
+       "slug": "롤러코스터-타이쿤-시리즈"
+      },
+      {
+       "name": "팀 포트리스 2",
+       "slug": "팀-포트리스-2"
+      },
+      {
+       "name": "카운터 스트라이크 시리즈",
+       "slug": "카운터-스트라이크-시리즈"
+      },
+      {
+       "name": "어몽어스",
+       "slug": "어몽어스"
+      },
+      {
+       "name": "팩토리오",
+       "slug": "팩토리오"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Tab",
+     "ok": true,
+     "names": []
+    },
+    {
+     "ai": "Naver AI Briefing",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "Terraria",
+       "slug": "terraria-2"
+      },
+      {
+       "name": "Vampire Survivors",
+       "slug": "vampire-survivors-2"
+      },
+      {
+       "name": "발라트로",
+       "slug": "발라트로"
+      },
+      {
+       "name": "브로타토",
+       "slug": "브로타토"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "gaming-pc-best-general-4",
+   "text": "스토리가 좋은 PC 게임 추천해 줘",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "ai": "Claude Haiku 5.5",
+     "ok": true,
+     "names": [
+      {
+       "name": "Baldur's Gate 3",
+       "slug": "baldur-s-gate-3-2"
+      },
+      {
+       "name": "The Witcher 3: Wild Hunt",
+       "slug": "the-witcher-3-wild-hunt-2"
+      },
+      {
+       "name": "레드 데드 리뎀션 2",
+       "slug": "레드-데드-리뎀션-2"
+      },
+      {
+       "name": "Kingdom Come: Deliverance II",
+       "slug": "kingdom-come-deliverance-ii-2"
+      },
+      {
+       "name": "Persona 5 Royal",
+       "slug": "persona-5-royal-2"
+      },
+      {
+       "name": "사이버펑크 2077",
+       "slug": "사이버펑크-2077"
+      },
+      {
+       "name": "Disco Elysium",
+       "slug": "disco-elysium-2"
+      },
+      {
+       "name": "Detroit: Become Human",
+       "slug": "detroit-become-human"
+      },
+      {
+       "name": "Pentiment",
+       "slug": "pentiment"
+      },
+      {
+       "name": "Citizen Sleeper",
+       "slug": "citizen-sleeper"
+      },
+      {
+       "name": "더 라스트 오브 어스 파트 1",
+       "slug": "더-라스트-오브-어스-파트-1"
+      },
+      {
+       "name": "갓 오브 워 (2018)",
+       "slug": "갓-오브-워-2018"
+      },
+      {
+       "name": "Mafia: Definitive Edition",
+       "slug": "mafia-definitive-edition"
+      },
+      {
+       "name": "Firewatch",
+       "slug": "firewatch-2"
+      },
+      {
+       "name": "Silent Hill 2 (콘텐츠)",
+       "slug": "silent-hill-2-content"
+      },
+      {
+       "name": "Return of the Obra Dinn",
+       "slug": "return-of-the-obra-dinn-2"
+      },
+      {
+       "name": "Outer Wilds",
+       "slug": "outer-wilds-2"
+      },
+      {
+       "name": "SOMA (콘텐츠)",
+       "slug": "soma-content"
+      }
+     ]
+    },
+    {
+     "ai": "Gemini 3.5 Flash-Lite",
+     "ok": true,
+     "names": [
+      {
+       "name": "Detroit: Become Human",
+       "slug": "detroit-become-human"
+      },
+      {
+       "name": "투 더 문",
+       "slug": "투-더-문"
+      },
+      {
+       "name": "Disco Elysium",
+       "slug": "disco-elysium-2"
+      },
+      {
+       "name": "The Witcher 3: Wild Hunt",
+       "slug": "the-witcher-3-wild-hunt-2"
+      },
+      {
+       "name": "사이버펑크 2077",
+       "slug": "사이버펑크-2077"
+      },
+      {
+       "name": "Baldur's Gate 3",
+       "slug": "baldur-s-gate-3-2"
+      },
+      {
+       "name": "더 라스트 오브 어스 파트 1",
+       "slug": "더-라스트-오브-어스-파트-1"
+      }
+     ]
+    },
+    {
+     "ai": "GPT-6 Luna",
+     "ok": true,
+     "names": [
+      {
+       "name": "Disco Elysium: The Final Cut",
+       "slug": "disco-elysium-the-final-cut-2"
+      },
+      {
+       "name": "Baldur's Gate 3",
+       "slug": "baldur-s-gate-3-2"
+      },
+      {
+       "name": "레드 데드 리뎀션 2",
+       "slug": "레드-데드-리뎀션-2"
+      },
+      {
+       "name": "Outer Wilds",
+       "slug": "outer-wilds-2"
+      },
+      {
+       "name": "The Witcher 3: Wild Hunt",
+       "slug": "the-witcher-3-wild-hunt-2"
+      },
+      {
+       "name": "What Remains of Edith Finch",
+       "slug": "what-remains-of-edith-finch-2"
+      }
+     ]
+    },
+    {
+     "ai": "Google AI Overviews",
+     "ok": true,
+     "names": [
+      {
+       "name": "레드 데드 리뎀션 2",
+       "slug": "레드-데드-리뎀션-2"
+      },
+      {
+       "name": "라스트 오브 어스",
+       "slug": "라스트-오브-어스"
+      },
+      {
+       "name": "BioShock",
+       "slug": "bioshock-2"
+      },
+      {
+       "name": "Final Fantasy VII Remake",
+       "slug": "final-fantasy-vii-remake"
+      },
+      {
+       "name": "씨 오브 스타즈",
+       "slug": "씨-오브-스타즈"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Tab",
+     "ok": true,
+     "names": [
+      {
+       "name": "레드 데드 리뎀션 2",
+       "slug": "레드-데드-리뎀션-2"
+      },
+      {
+       "name": "Baldur's Gate 3",
+       "slug": "baldur-s-gate-3-2"
+      },
+      {
+       "name": "Disco Elysium",
+       "slug": "disco-elysium-2"
+      },
+      {
+       "name": "Detroit: Become Human",
+       "slug": "detroit-become-human"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Briefing",
+     "ok": true,
+     "names": [
+      {
+       "name": "Disco Elysium",
+       "slug": "disco-elysium-2"
+      },
+      {
+       "name": "Baldur's Gate 3",
+       "slug": "baldur-s-gate-3-2"
+      },
+      {
+       "name": "The Witcher 3: Wild Hunt",
+       "slug": "the-witcher-3-wild-hunt-2"
+      },
+      {
+       "name": "언더테일",
+       "slug": "언더테일"
+      },
+      {
+       "name": "Outer Wilds",
+       "slug": "outer-wilds-2"
+      },
+      {
+       "name": "Kingdom Come: Deliverance II",
+       "slug": "kingdom-come-deliverance-ii-2"
+      },
+      {
+       "name": "더 라스트 오브 어스 파트 1",
+       "slug": "더-라스트-오브-어스-파트-1"
+      },
+      {
+       "name": "레드 데드 리뎀션 2",
+       "slug": "레드-데드-리뎀션-2"
+      },
+      {
+       "name": "Detroit: Become Human",
+       "slug": "detroit-become-human"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "pc-games-newcomers-ko",
+   "text": "입문자에게 추천할 PC 게임은?",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "ai": "Claude Haiku 5.5",
+     "ok": true,
+     "names": [
+      {
+       "name": "마인크래프트",
+       "slug": "마인크래프트"
+      },
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "포털 2",
+       "slug": "포털-2"
+      },
+      {
+       "name": "Fall Guys",
+       "slug": "fall-guys"
+      },
+      {
+       "name": "레고 시리즈",
+       "slug": "레고-시리즈"
+      },
+      {
+       "name": "Civilization VI",
+       "slug": "civilization-vi-2"
+      },
+      {
+       "name": "하스스톤",
+       "slug": "하스스톤"
+      },
+      {
+       "name": "발라트로",
+       "slug": "발라트로"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      },
+      {
+       "name": "Celeste",
+       "slug": "celeste-2"
+      },
+      {
+       "name": "팰월드",
+       "slug": "팰월드"
+      },
+      {
+       "name": "명일방주",
+       "slug": "명일방주"
+      },
+      {
+       "name": "Firewatch",
+       "slug": "firewatch-2"
+      }
+     ]
+    },
+    {
+     "ai": "Gemini 3.5 Flash-Lite",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "데이브 더 다이버",
+       "slug": "데이브-더-다이버"
+      },
+      {
+       "name": "포털 2",
+       "slug": "포털-2"
+      },
+      {
+       "name": "Stray",
+       "slug": "stray-2"
+      },
+      {
+       "name": "Vampire Survivors",
+       "slug": "vampire-survivors-2"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      },
+      {
+       "name": "포르자 호라이즌 5",
+       "slug": "포르자-호라이즌-5"
+      }
+     ]
+    },
+    {
+     "ai": "GPT-6 Luna",
+     "ok": true,
+     "names": [
+      {
+       "name": "언패킹",
+       "slug": "언패킹"
+      },
+      {
+       "name": "데이브 더 다이버",
+       "slug": "데이브-더-다이버"
+      },
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "포털 2",
+       "slug": "포털-2"
+      }
+     ]
+    },
+    {
+     "ai": "Google AI Overviews",
+     "ok": true,
+     "names": [
+      {
+       "name": "The Witcher 3: Wild Hunt",
+       "slug": "the-witcher-3-wild-hunt-2"
+      },
+      {
+       "name": "호라이즌 제로 던",
+       "slug": "호라이즌-제로-던"
+      },
+      {
+       "name": "고스트 오브 쓰시마",
+       "slug": "고스트-오브-쓰시마"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      },
+      {
+       "name": "Rocket League",
+       "slug": "rocket-league-2"
+      },
+      {
+       "name": "Valorant",
+       "slug": "valorant-2"
+      },
+      {
+       "name": "리그 오브 레전드",
+       "slug": "리그-오브-레전드"
+      },
+      {
+       "name": "전략적 팀 전투",
+       "slug": "전략적-팀-전투"
+      },
+      {
+       "name": "오버워치",
+       "slug": "오버워치"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Tab",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "Genshin Impact",
+       "slug": "genshin-impact-2"
+      },
+      {
+       "name": "라이즈 오브 툼레이더",
+       "slug": "라이즈-오브-툼레이더"
+      },
+      {
+       "name": "팰월드",
+       "slug": "팰월드"
+      },
+      {
+       "name": "명일방주",
+       "slug": "명일방주"
+      },
+      {
+       "name": "Honkai: Star Rail",
+       "slug": "honkai-star-rail-2"
+      },
+      {
+       "name": "Grand Theft Auto V",
+       "slug": "grand-theft-auto-v-2"
+      },
+      {
+       "name": "바이오하자드 RE:4",
+       "slug": "바이오하자드-re-4"
+      },
+      {
+       "name": "포털 2",
+       "slug": "포털-2"
+      },
+      {
+       "name": "Vampire Survivors",
+       "slug": "vampire-survivors-2"
+      },
+      {
+       "name": "Valorant",
+       "slug": "valorant-2"
+      },
+      {
+       "name": "오버워치2",
+       "slug": "오버워치2"
+      },
+      {
+       "name": "Warframe",
+       "slug": "warframe-2"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Briefing",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "포털 2",
+       "slug": "포털-2"
+      },
+      {
+       "name": "Vampire Survivors",
+       "slug": "vampire-survivors-2"
+      },
+      {
+       "name": "라이즈 오브 툼레이더",
+       "slug": "라이즈-오브-툼레이더"
+      },
+      {
+       "name": "Grand Theft Auto V",
+       "slug": "grand-theft-auto-v-2"
+      },
+      {
+       "name": "팰월드",
+       "slug": "팰월드"
+      },
+      {
+       "name": "명일방주",
+       "slug": "명일방주"
+      },
+      {
+       "name": "Honkai: Star Rail",
+       "slug": "honkai-star-rail-2"
+      },
+      {
+       "name": "바이오하자드 RE:4",
+       "slug": "바이오하자드-re-4"
+      },
+      {
+       "name": "로스트아크",
+       "slug": "로스트아크"
+      },
+      {
+       "name": "Into the Breach",
+       "slug": "into-the-breach-2"
+      },
+      {
+       "name": "Triangle Strategy",
+       "slug": "triangle-strategy"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "pc-games-all-time-ko",
+   "text": "역대 최고의 PC 게임은?",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "ai": "Claude Haiku 5.5",
+     "ok": true,
+     "names": [
+      {
+       "name": "Baldur's Gate 3",
+       "slug": "baldur-s-gate-3-2"
+      },
+      {
+       "name": "엘든 링",
+       "slug": "엘든-링"
+      },
+      {
+       "name": "레드 데드 리뎀션 2",
+       "slug": "레드-데드-리뎀션-2"
+      },
+      {
+       "name": "The Witcher 3: Wild Hunt",
+       "slug": "the-witcher-3-wild-hunt-2"
+      },
+      {
+       "name": "하프라이프 2",
+       "slug": "하프라이프-2"
+      },
+      {
+       "name": "둠",
+       "slug": "둠"
+      },
+      {
+       "name": "문명 시리즈",
+       "slug": "문명-시리즈"
+      },
+      {
+       "name": "Disco Elysium",
+       "slug": "disco-elysium-2"
+      }
+     ]
+    },
+    {
+     "ai": "Gemini 3.5 Flash-Lite",
+     "ok": true,
+     "names": [
+      {
+       "name": "하프라이프 2",
+       "slug": "하프라이프-2"
+      },
+      {
+       "name": "Baldur's Gate 3",
+       "slug": "baldur-s-gate-3-2"
+      },
+      {
+       "name": "Disco Elysium",
+       "slug": "disco-elysium-2"
+      },
+      {
+       "name": "The Witcher 3: Wild Hunt",
+       "slug": "the-witcher-3-wild-hunt-2"
+      },
+      {
+       "name": "문명 시리즈",
+       "slug": "문명-시리즈"
+      },
+      {
+       "name": "월드 오브 워크래프트",
+       "slug": "월드-오브-워크래프트"
+      }
+     ]
+    },
+    {
+     "ai": "GPT-6 Luna",
+     "ok": true,
+     "names": [
+      {
+       "name": "Baldur's Gate 3",
+       "slug": "baldur-s-gate-3-2"
+      },
+      {
+       "name": "하프라이프 2",
+       "slug": "하프라이프-2"
+      },
+      {
+       "name": "마인크래프트",
+       "slug": "마인크래프트"
+      }
+     ]
+    },
+    {
+     "ai": "Google AI Overviews",
+     "ok": true,
+     "names": [
+      {
+       "name": "하프라이프 2",
+       "slug": "하프라이프-2"
+      },
+      {
+       "name": "Baldur's Gate 3",
+       "slug": "baldur-s-gate-3-2"
+      },
+      {
+       "name": "마인크래프트",
+       "slug": "마인크래프트"
+      },
+      {
+       "name": "디아블로 III",
+       "slug": "디아블로-iii"
+      },
+      {
+       "name": "카운터 스트라이크 시리즈",
+       "slug": "카운터-스트라이크-시리즈"
+      },
+      {
+       "name": "리그 오브 레전드",
+       "slug": "리그-오브-레전드"
+      },
+      {
+       "name": "스타크래프트",
+       "slug": "스타크래프트"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Tab",
+     "ok": true,
+     "names": [
+      {
+       "name": "마인크래프트",
+       "slug": "마인크래프트"
+      },
+      {
+       "name": "리그 오브 레전드",
+       "slug": "리그-오브-레전드"
+      },
+      {
+       "name": "Tetris",
+       "slug": "tetris-2"
+      },
+      {
+       "name": "스타크래프트",
+       "slug": "스타크래프트"
+      },
+      {
+       "name": "Counter-Strike 2",
+       "slug": "counter-strike-2-2"
+      },
+      {
+       "name": "포르자 호라이즌 6",
+       "slug": "포르자-호라이즌-6"
+      },
+      {
+       "name": "붉은사막 (게임)",
+       "slug": "crimson-desert-video-game"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Briefing",
+     "ok": true,
+     "names": [
+      {
+       "name": "스타크래프트",
+       "slug": "스타크래프트"
+      },
+      {
+       "name": "디아블로 (콘텐츠)",
+       "slug": "디아블로-content"
+      },
+      {
+       "name": "마인크래프트",
+       "slug": "마인크래프트"
+      },
+      {
+       "name": "엘든 링",
+       "slug": "엘든-링"
+      },
+      {
+       "name": "포르자 호라이즌 6",
+       "slug": "포르자-호라이즌-6"
+      },
+      {
+       "name": "Baldur's Gate 3",
+       "slug": "baldur-s-gate-3-2"
+      },
+      {
+       "name": "The Witcher 3: Wild Hunt",
+       "slug": "the-witcher-3-wild-hunt-2"
+      },
+      {
+       "name": "Skyrim",
+       "slug": "skyrim"
+      },
+      {
+       "name": "하프라이프 2",
+       "slug": "하프라이프-2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "indie-games-casual-players-ko",
+   "text": "캐주얼 유저에게 가장 좋은 인디 게임은?",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "ai": "Claude Haiku 5.5",
+     "ok": true,
+     "names": [
+      {
+       "name": "Creature Kitchen",
+       "slug": "creature-kitchen"
+      },
+      {
+       "name": "Dressmaker",
+       "slug": "dressmaker"
+      },
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "데이브 더 다이버",
+       "slug": "데이브-더-다이버"
+      },
+      {
+       "name": "How to Fish",
+       "slug": "how-to-fish"
+      },
+      {
+       "name": "Big Walk",
+       "slug": "big-walk"
+      },
+      {
+       "name": "메챠 카멜레온",
+       "slug": "메챠-카멜레온"
+      },
+      {
+       "name": "리썰 컴퍼니",
+       "slug": "리썰-컴퍼니"
+      },
+      {
+       "name": "Phasmophobia",
+       "slug": "phasmophobia-2"
+      },
+      {
+       "name": "Denshattack!",
+       "slug": "denshattack"
+      },
+      {
+       "name": "Demon Tides",
+       "slug": "demon-tides-2"
+      },
+      {
+       "name": "Rune Bouncer",
+       "slug": "rune-bouncer"
+      },
+      {
+       "name": "Letter Tangle",
+       "slug": "letter-tangle"
+      },
+      {
+       "name": "발라트로",
+       "slug": "발라트로"
+      },
+      {
+       "name": "슬레이 더 스파이어",
+       "slug": "슬레이-더-스파이어"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      },
+      {
+       "name": "Vampire Survivors",
+       "slug": "vampire-survivors-2"
+      },
+      {
+       "name": "Mewgenics",
+       "slug": "mewgenics-2"
+      },
+      {
+       "name": "Moonlighter 2: The Endless Vault",
+       "slug": "moonlighter-2-the-endless-vault"
+      },
+      {
+       "name": "Mina the Hollower",
+       "slug": "mina-the-hollower-2"
+      }
+     ]
+    },
+    {
+     "ai": "Gemini 3.5 Flash-Lite",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "언패킹",
+       "slug": "언패킹"
+      },
+      {
+       "name": "도넛 카운티",
+       "slug": "도넛-카운티"
+      },
+      {
+       "name": "루미네스",
+       "slug": "루미네스"
+      },
+      {
+       "name": "포테이토 플라워 팩토리",
+       "slug": "포테이토-플라워-팩토리"
+      },
+      {
+       "name": "Vampire Survivors",
+       "slug": "vampire-survivors-2"
+      },
+      {
+       "name": "어 쇼트 하이크",
+       "slug": "어-쇼트-하이크"
+      },
+      {
+       "name": "투 더 문",
+       "slug": "투-더-문"
+      }
+     ]
+    },
+    {
+     "ai": "GPT-6 Luna",
+     "ok": true,
+     "names": [
+      {
+       "name": "언패킹",
+       "slug": "언패킹"
+      },
+      {
+       "name": "어 쇼트 하이크",
+       "slug": "어-쇼트-하이크"
+      },
+      {
+       "name": "데이브 더 다이버",
+       "slug": "데이브-더-다이버"
+      }
+     ]
+    },
+    {
+     "ai": "Google AI Overviews",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "발라트로",
+       "slug": "발라트로"
+      },
+      {
+       "name": "언패킹",
+       "slug": "언패킹"
+      },
+      {
+       "name": "데이브 더 다이버",
+       "slug": "데이브-더-다이버"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Tab",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "Slime Rancher 2",
+       "slug": "slime-rancher-2-2"
+      },
+      {
+       "name": "Celeste",
+       "slug": "celeste-2"
+      },
+      {
+       "name": "Hollow Knight",
+       "slug": "hollow-knight-2"
+      },
+      {
+       "name": "치치의 작은 광산",
+       "slug": "치치의-작은-광산"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Briefing",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "언패킹",
+       "slug": "언패킹"
+      },
+      {
+       "name": "어 쇼트 하이크",
+       "slug": "어-쇼트-하이크"
+      },
+      {
+       "name": "두근두근 문예부!",
+       "slug": "두근두근-문예부"
+      },
+      {
+       "name": "더 서퍼",
+       "slug": "더-서퍼"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "indie-games-ever-made-ko",
+   "text": "역대 최고의 인디 게임은?",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "ai": "Claude Haiku 5.5",
+     "ok": true,
+     "names": [
+      {
+       "name": "Hollow Knight",
+       "slug": "hollow-knight-2"
+      },
+      {
+       "name": "Celeste",
+       "slug": "celeste-2"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      },
+      {
+       "name": "언더테일",
+       "slug": "언더테일"
+      },
+      {
+       "name": "브레이드",
+       "slug": "브레이드"
+      },
+      {
+       "name": "마인크래프트",
+       "slug": "마인크래프트"
+      },
+      {
+       "name": "Terraria",
+       "slug": "terraria-2"
+      },
+      {
+       "name": "The Binding of Isaac",
+       "slug": "the-binding-of-isaac"
+      },
+      {
+       "name": "슬레이 더 스파이어",
+       "slug": "슬레이-더-스파이어"
+      },
+      {
+       "name": "Cuphead",
+       "slug": "cuphead-2"
+      },
+      {
+       "name": "Spelunky",
+       "slug": "spelunky-3"
+      },
+      {
+       "name": "The Witness",
+       "slug": "the-witness-2"
+      },
+      {
+       "name": "World of Goo",
+       "slug": "world-of-goo"
+      },
+      {
+       "name": "Outer Wilds",
+       "slug": "outer-wilds-2"
+      },
+      {
+       "name": "Disco Elysium",
+       "slug": "disco-elysium-2"
+      },
+      {
+       "name": "Don’t Starve",
+       "slug": "don-t-starve"
+      },
+      {
+       "name": "Subnautica",
+       "slug": "subnautica-2"
+      }
+     ]
+    },
+    {
+     "ai": "Gemini 3.5 Flash-Lite",
+     "ok": true,
+     "names": [
+      {
+       "name": "Hollow Knight",
+       "slug": "hollow-knight-2"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      },
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "Outer Wilds",
+       "slug": "outer-wilds-2"
+      },
+      {
+       "name": "Disco Elysium",
+       "slug": "disco-elysium-2"
+      },
+      {
+       "name": "언더테일",
+       "slug": "언더테일"
+      },
+      {
+       "name": "Celeste",
+       "slug": "celeste-2"
+      }
+     ]
+    },
+    {
+     "ai": "GPT-6 Luna",
+     "ok": true,
+     "names": [
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "마인크래프트",
+       "slug": "마인크래프트"
+      },
+      {
+       "name": "언더테일",
+       "slug": "언더테일"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      }
+     ]
+    },
+    {
+     "ai": "Google AI Overviews",
+     "ok": true,
+     "names": [
+      {
+       "name": "마인크래프트",
+       "slug": "마인크래프트"
+      },
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "브레이드",
+       "slug": "브레이드"
+      },
+      {
+       "name": "인사이드",
+       "slug": "인사이드"
+      },
+      {
+       "name": "앵그리버드",
+       "slug": "앵그리버드"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Tab",
+     "ok": true,
+     "names": [
+      {
+       "name": "Hollow Knight",
+       "slug": "hollow-knight-2"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      },
+      {
+       "name": "언더테일",
+       "slug": "언더테일"
+      },
+      {
+       "name": "Outer Wilds",
+       "slug": "outer-wilds-2"
+      },
+      {
+       "name": "Celeste",
+       "slug": "celeste-2"
+      },
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "Disco Elysium",
+       "slug": "disco-elysium-2"
+      },
+      {
+       "name": "슬레이 더 스파이어",
+       "slug": "슬레이-더-스파이어"
+      },
+      {
+       "name": "팩토리오",
+       "slug": "팩토리오"
+      },
+      {
+       "name": "발라트로",
+       "slug": "발라트로"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Briefing",
+     "ok": true,
+     "names": [
+      {
+       "name": "Hollow Knight",
+       "slug": "hollow-knight-2"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      },
+      {
+       "name": "언더테일",
+       "slug": "언더테일"
+      },
+      {
+       "name": "Celeste",
+       "slug": "celeste-2"
+      },
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "발라트로",
+       "slug": "발라트로"
+      },
+      {
+       "name": "클레르 옵스퀠: 33 원정대",
+       "slug": "클레르-옵스퀠-33-원정대"
+      },
+      {
+       "name": "암네시아: 더 다크 디센트",
+       "slug": "암네시아-더-다크-디센트"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "indie-games-innovative-ko",
+   "text": "가장 혁신적인 인디 게임은?",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "ai": "Claude Haiku 5.5",
+     "ok": true,
+     "names": [
+      {
+       "name": "The Outer Frame",
+       "slug": "the-outer-frame"
+      },
+      {
+       "name": "Big Walk",
+       "slug": "big-walk"
+      },
+      {
+       "name": "메챠 카멜레온",
+       "slug": "메챠-카멜레온"
+      },
+      {
+       "name": "Mewgenics",
+       "slug": "mewgenics-2"
+      },
+      {
+       "name": "Mina the Hollower",
+       "slug": "mina-the-hollower-2"
+      },
+      {
+       "name": "Cairn",
+       "slug": "cairn-2"
+      }
+     ]
+    },
+    {
+     "ai": "Gemini 3.5 Flash-Lite",
+     "ok": true,
+     "names": [
+      {
+       "name": "언더테일",
+       "slug": "언더테일"
+      },
+      {
+       "name": "Disco Elysium",
+       "slug": "disco-elysium-2"
+      },
+      {
+       "name": "Outer Wilds",
+       "slug": "outer-wilds-2"
+      },
+      {
+       "name": "페이퍼 플리즈",
+       "slug": "페이퍼-플리즈"
+      },
+      {
+       "name": "마인크래프트",
+       "slug": "마인크래프트"
+      },
+      {
+       "name": "슬레이 더 스파이어",
+       "slug": "슬레이-더-스파이어"
+      }
+     ]
+    },
+    {
+     "ai": "GPT-6 Luna",
+     "ok": true,
+     "names": [
+      {
+       "name": "바바 이즈 유",
+       "slug": "바바-이즈-유"
+      },
+      {
+       "name": "Outer Wilds",
+       "slug": "outer-wilds-2"
+      },
+      {
+       "name": "발라트로",
+       "slug": "발라트로"
+      }
+     ]
+    },
+    {
+     "ai": "Google AI Overviews",
+     "ok": true,
+     "names": [
+      {
+       "name": "브레이드",
+       "slug": "브레이드"
+      },
+      {
+       "name": "언더테일",
+       "slug": "언더테일"
+      },
+      {
+       "name": "페이퍼 플리즈",
+       "slug": "페이퍼-플리즈"
+      },
+      {
+       "name": "Her Story",
+       "slug": "her-story-2"
+      },
+      {
+       "name": "코쿤(Cocoon)",
+       "slug": "코쿤-cocoon"
+      },
+      {
+       "name": "Skul: The Hero Slayer",
+       "slug": "skul-the-hero-slayer"
+      },
+      {
+       "name": "데이브 더 다이버",
+       "slug": "데이브-더-다이버"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Tab",
+     "ok": true,
+     "names": [
+      {
+       "name": "Outer Wilds",
+       "slug": "outer-wilds-2"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      },
+      {
+       "name": "Stardew Valley",
+       "slug": "stardew-valley-2"
+      },
+      {
+       "name": "Blue Prince",
+       "slug": "blue-prince-2"
+      },
+      {
+       "name": "스타바이트",
+       "slug": "스타바이트"
+      },
+      {
+       "name": "피크 (게임)",
+       "slug": "피크-게임"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Briefing",
+     "ok": true,
+     "names": [
+      {
+       "name": "Outer Wilds",
+       "slug": "outer-wilds-2"
+      },
+      {
+       "name": "브레이드",
+       "slug": "브레이드"
+      },
+      {
+       "name": "Hades",
+       "slug": "hades-2"
+      },
+      {
+       "name": "클레어 옵스큐어: 익스페디션 33",
+       "slug": "클레어-옵스큐어-익스페디션-33"
+      },
+      {
+       "name": "동굴 이야기",
+       "slug": "동굴-이야기"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "slug": "gaming-indie-best-general",
+   "text": "한국 인디 게임 추천해 줘",
+   "week": "2026-12-20",
+   "answers": [
+    {
+     "ai": "Claude Haiku 5.5",
+     "ok": true,
+     "names": [
+      {
+       "name": "마법소녀의 인습촌",
+       "slug": "마법소녀의-인습촌"
+      },
+      {
+       "name": "Killa",
+       "slug": "killa"
+      },
+      {
+       "name": "Interscape",
+       "slug": "interscape"
+      },
+      {
+       "name": "NAMMO",
+       "slug": "nammo"
+      },
+      {
+       "name": "진홍 서약",
+       "slug": "진홍-서약"
+      },
+      {
+       "name": "도키몬: 퀘스트",
+       "slug": "도키몬-퀘스트"
+      },
+      {
+       "name": "햄스터톡",
+       "slug": "햄스터톡"
+      },
+      {
+       "name": "Copy to Paste",
+       "slug": "copy-to-paste"
+      },
+      {
+       "name": "프리즌 퀸",
+       "slug": "프리즌-퀸"
+      },
+      {
+       "name": "Glaceired",
+       "slug": "glaceired"
+      },
+      {
+       "name": "IGNOTUS",
+       "slug": "ignotus"
+      },
+      {
+       "name": "Steam",
+       "slug": "steam-2"
+      }
+     ]
+    },
+    {
+     "ai": "Gemini 3.5 Flash-Lite",
+     "ok": true,
+     "names": [
+      {
+       "name": "산나비",
+       "slug": "산나비"
+      },
+      {
+       "name": "Shape of Dreams",
+       "slug": "shape-of-dreams"
+      },
+      {
+       "name": "던그리드",
+       "slug": "던그리드"
+      },
+      {
+       "name": "로보토미 코퍼레이션",
+       "slug": "로보토미-코퍼레이션"
+      },
+      {
+       "name": "라이브러리 오브 루이나",
+       "slug": "라이브러리-오브-루이나"
+      },
+      {
+       "name": "마녀의샘R",
+       "slug": "마녀의샘r"
+      },
+      {
+       "name": "숲속의 작은 마녀",
+       "slug": "숲속의-작은-마녀"
+      }
+     ]
+    },
+    {
+     "ai": "GPT-6 Luna",
+     "ok": true,
+     "names": [
+      {
+       "name": "산나비",
+       "slug": "산나비"
+      },
+      {
+       "name": "Skul: The Hero Slayer",
+       "slug": "skul-the-hero-slayer"
+      },
+      {
+       "name": "미제사건은 끝내야 하니까",
+       "slug": "미제사건은-끝내야-하니까"
+      },
+      {
+       "name": "라이브러리 오브 루이나",
+       "slug": "라이브러리-오브-루이나"
+      },
+      {
+       "name": "The Coma: Recut",
+       "slug": "the-coma-recut"
+      },
+      {
+       "name": "메탈릭 차일드",
+       "slug": "메탈릭-차일드"
+      },
+      {
+       "name": "Steam",
+       "slug": "steam-2"
+      }
+     ]
+    },
+    {
+     "ai": "Google AI Overviews",
+     "ok": true,
+     "names": [
+      {
+       "name": "Shape of Dreams",
+       "slug": "shape-of-dreams"
+      },
+      {
+       "name": "산나비",
+       "slug": "산나비"
+      },
+      {
+       "name": "Skul: The Hero Slayer",
+       "slug": "skul-the-hero-slayer"
+      },
+      {
+       "name": "데이브 더 다이버",
+       "slug": "데이브-더-다이버"
+      },
+      {
+       "name": "마녀의샘R",
+       "slug": "마녀의샘r"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Tab",
+     "ok": true,
+     "names": [
+      {
+       "name": "서울 좀비 시티",
+       "slug": "서울-좀비-시티"
+      },
+      {
+       "name": "세피리아",
+       "slug": "세피리아"
+      },
+      {
+       "name": "이나리",
+       "slug": "이나리"
+      }
+     ]
+    },
+    {
+     "ai": "Naver AI Briefing",
+     "ok": true,
+     "names": [
+      {
+       "name": "Streetdog BMX",
+       "slug": "streetdog-bmx"
+      },
+      {
+       "name": "Flamecraft: The Board Game",
+       "slug": "flamecraft-the-board-game"
+      },
+      {
+       "name": "Cryptid Hollow",
+       "slug": "cryptid-hollow"
+      },
+      {
+       "name": "다함께 돔황챠!",
+       "slug": "다함께-돔황챠"
+      },
+      {
+       "name": "Fine Print: Poster Restoration",
+       "slug": "fine-print-poster-restoration"
+      },
+      {
+       "name": "Hollow Knight",
+       "slug": "hollow-knight-2"
+      },
+      {
+       "name": "타이니 북샵",
+       "slug": "타이니-북샵"
+      },
+      {
+       "name": "Skul: The Hero Slayer",
+       "slug": "skul-the-hero-slayer"
+      },
+      {
+       "name": "Darkphobia",
+       "slug": "darkphobia"
+      },
+      {
+       "name": "Fluffytail: 다람쥐 대모험",
+       "slug": "fluffytail-다람쥐-대모험"
+      },
+      {
+       "name": "로스트 메트로 서울",
+       "slug": "로스트-메트로-서울"
+      },
+      {
+       "name": "테라노바",
+       "slug": "테라노바"
+      },
+      {
+       "name": "WINGSPAN",
+       "slug": "wingspan-2"
+      },
+      {
+       "name": "Overcooked! All You Can Eat",
+       "slug": "overcooked-all-you-can-eat-2"
+      },
+      {
+       "name": "iOS",
+       "slug": "ios-2"
+      },
+      {
+       "name": "Android",
+       "slug": "android-2"
+      },
+      {
+       "name": "Steam",
+       "slug": "steam-2"
+      },
+      {
+       "name": "Nintendo Switch",
+       "slug": "nintendo-switch-2"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
