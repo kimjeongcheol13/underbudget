@@ -1,0 +1,52 @@
+name: 카테고리 질문과 AI 답변 속 가격 확인
+
+on:
+  workflow_dispatch:
+    inputs:
+      category:
+        description: 카테고리 key
+        default: products-sports-camping
+
+permissions: {}
+
+jobs:
+  questions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 질문 목록과 최근 답변 조회 (요청 2회, 한도는 질문 수만큼 차감)
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+          CATEGORY: ${{ inputs.category }}
+        run: |
+          [[ "$CATEGORY" =~ ^[a-z0-9-]+$ ]] || { echo "카테고리 key 형식 오류"; exit 1; }
+          fetch() {
+            local status
+            status=$(printf 'Authorization: Bearer %s' "$GENRANK_API_KEY" | curl -sS --max-time 60 -H @- \
+              -o "$2" -w '%{http_code}' "https://www.genrank.com/api/v2$1")
+            echo "상태코드: $status"
+            [ "$status" = 200 ]
+          }
+          cd "$RUNNER_TEMP"
+          fetch "/categories/$CATEGORY/questions?language=ko&limit=50" q.json
+          slugs=$(jq -r '[.questions[] | select(.status=="active") | .slug] | .[:50] | join(",")' q.json)
+          sleep 7
+          fetch "/questions/results?language=ko&slugs=$slugs" r.json
+          cat > show.py <<'PY'
+          import json, re
+
+          PRICE = re.compile(r"\d[\d,.]*\s*(?:만\s*\d*[\d,]*\s*|천\s*)?원")
+          for r in json.load(open("r.json", encoding="utf-8"))["results"]:
+              names = {m["model_id"]: m["name"] for m in r["models"]}
+              print(f"\n=== {r['question']['text']} [{r['question']['slug']}] {r['week_start']}")
+              for a in r["responses"]:
+                  text = a.get("response_text") or ""
+                  prices = list(PRICE.finditer(text))
+                  print(f"* {names.get(a['model_id'], a['model_id'])}: {a['status']}, {len(text)}자, "
+                        f"가격 표현 {len(prices)}개, 출처 {len(a['citations'])}개")
+                  print("    추천:", ", ".join(e["name"] for e in a["entities"][:12]))
+                  for m in prices[:4]:
+                      print("    가격:", " ".join(text[max(0, m.start() - 60):m.end() + 10].split()))
+          print("\n데이터 출처: GenRank.com")
+          PY
+          python3 show.py
