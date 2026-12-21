@@ -1,0 +1,65 @@
+name: 질문·브랜드가 많은 카테고리 보기
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  depth:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: /categories 1회 호출 후 집계
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: |
+          cat > "$RUNNER_TEMP/depth.py" <<'PY'
+          import json, sys
+          from collections import Counter
+
+          data = json.load(open(sys.argv[1], encoding="utf-8"))
+          cats = data["categories"]
+          by_key = {c["key"]: c for c in cats}
+          parents = {c.get("parent_key") for c in cats}
+          leaves = [c for c in cats if c["key"] not in parents]
+          order = lambda c: (-c["questions"], -c["brands"], c["key"])
+
+
+          def path(c):
+              names, seen = [], set()
+              while c and c["key"] not in seen:
+                  seen.add(c["key"])
+                  names.append(c["name_ko"])
+                  c = by_key.get(c.get("parent_key"))
+              return " > ".join(reversed(names))
+
+
+          def show(title, rows):
+              print(f"\n=== {title}")
+              for i, c in enumerate(rows, 1):
+                  top = ", ".join(x["name"] for x in c.get("leaders") or [])
+                  print(f"{i}. {path(c)} [{c['key']}] 질문 {c['questions']}, 브랜드 {c['brands']}, "
+                        f"지역 질문 {c['regional_questions']} | {top}")
+
+
+          print(f"받은 카테고리 {len(cats)}/{data['total']}개, 맨 아래 단계 {len(leaves)}개")
+          print("단계별 개수:", dict(sorted(Counter(c["level"] for c in cats).items())))
+          print("맨 아래 단계의 질문 수 분포(질문 수: 카테고리 수):",
+                dict(sorted(Counter(c["questions"] for c in leaves).items())))
+          show("맨 아래 단계: 질문 많은 순 30", sorted(leaves, key=order)[:30])
+          show("맨 아래 단계: 브랜드 많은 순 20", sorted(leaves, key=lambda c: (-c["brands"], c["key"]))[:20])
+          show("상위 카테고리(하위 합산): 질문 많은 순 25",
+               sorted((c for c in cats if c["key"] in parents), key=order)[:25])
+          words = ("sport", "스포츠", "야구", "축구", "골프", "농구", "운동")
+          show("스포츠 관련", sorted((c for c in cats if any(
+              w in f"{c['key']} {c['name_ko']}".lower() for w in words)), key=order))
+          print("\n데이터 출처: GenRank.com")
+          PY
+          status=$(printf 'Authorization: Bearer %s' "$GENRANK_API_KEY" | curl -sS --max-time 60 -H @- \
+            -D "$RUNNER_TEMP/headers" -o "$RUNNER_TEMP/body.json" -w '%{http_code}' \
+            "https://www.genrank.com/api/v2/categories?language=ko&limit=1000")
+          echo "상태코드: $status"
+          grep -i '^x-quota-remaining:' "$RUNNER_TEMP/headers" || true
+          [ "$status" = 200 ] || exit 1
+          python3 "$RUNNER_TEMP/depth.py" "$RUNNER_TEMP/body.json"
