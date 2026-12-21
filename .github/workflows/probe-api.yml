@@ -1,0 +1,154 @@
+name: GenRank API 데이터 확인
+
+on:
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 6개 엔드포인트 호출 후 요약 출력
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+        run: |
+          cat > "$RUNNER_TEMP/probe.py" <<'PY'
+          import json, os, sys, time
+          import urllib.error, urllib.request
+
+          BASE = "https://www.genrank.com/api/v2"
+          CAT = "/categories/orgs-sports"
+
+
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              # 리다이렉트를 따라가면 키가 다른 주소로 전달되고 호출 수도 늘어난다.
+              def redirect_request(self, *args):
+                  return None
+
+
+          opener = urllib.request.build_opener(NoRedirect)
+
+
+          def get(path, key):
+              req = urllib.request.Request(BASE + path, headers={
+                  "Authorization": f"Bearer {key}",
+                  "Accept": "application/json",
+                  "User-Agent": "api-probe/1.0",
+              })
+              try:
+                  with opener.open(req, timeout=60) as r:
+                      return r.status, r.headers, r.read()
+              except urllib.error.HTTPError as e:
+                  return e.code, e.headers, e.read()
+
+
+          def runs(d):
+              done = [r for r in d["runs"] if r["status"] == "completed"]
+              print("받은 회차:", [(r["week_start"], r["status"]) for r in d["runs"]])
+              if not done:
+                  print("최근 completed 주차: 없음")
+                  return
+              r = max(done, key=lambda r: r["week_start"])
+              print(f"최근 completed 주차: {r['week_start']} "
+                    f"(질문 {r['questions_completed']}/{r['questions_total']}, 완료 {r['completed_at']})")
+
+
+          def categories(d):
+              print("카테고리 총 개수:", d["total"])
+              print("key 예시:", [c["key"] for c in d["categories"][:5]])
+
+
+          def history(d):
+              weeks = sorted(d["weeks"], key=lambda w: w["week_start"])
+              print("남아 있는 주차 수:", len(weeks))
+              if weeks:
+                  print("가장 오래된 week_start:", weeks[0]["week_start"])
+                  print("가장 최근 week_start:", weeks[-1]["week_start"])
+              print("methodology_version 종류:", sorted({str(w["methodology_version"]) for w in weeks}))
+
+
+          def matrix(d):
+              print("기간:", d["window"]["from_week"], "~", d["window"]["to_week"])
+              names = {s["model_id"]: s["name"] for s in d["surfaces"]}
+              print(f"surfaces {len(names)}개:")
+              for s in d["surfaces"]:
+                  print(f"  - {s['name']} ({s['model_id']}, {s['role']}, 가중치 {s['weight']})")
+              ranked = sorted((r for r in d["rows"] if r["rank"] is not None), key=lambda r: r["rank"])
+              for r in ranked[:3]:
+                  print(f"{r['rank']}위 {r['name']}: 합계 {r['total']['mentions']}/{r['total']['trials']}")
+                  for c in r["cells"]:
+                      print(f"  - {names.get(c['model_id'], c['model_id'])}: {c['mentions']}/{c['trials']}")
+
+
+          def graph(d):
+              # 카테고리 graph에는 co_mentions 필드가 없고 edges가 같은 정보다.
+              names = {n["id"]: n["name"] for n in d["nodes"]}
+              edges = sorted(d["edges"], key=lambda e: -e["answers"])
+              print(f"노드 {len(names)}개, 함께 언급된 쌍(edges) {len(edges)}개, 상위 5개:")
+              for e in edges[:5]:
+                  print(f"  - {names.get(e['a'], e['a'])} + {names.get(e['b'], e['b'])}: "
+                        f"답변 {e['answers']}, 질문 {e['questions']}, AI {e['surfaces']}")
+
+
+          def citations(d):
+              domains = d["domains"]
+              filled = [x for x in domains if any(m["responses"] for m in x.get("by_model") or [])]
+              print("주차:", d["week_start"], "/ 인용 데이터가 있는 주차 수:", len(d["weeks"]))
+              print("by_model 데이터:", "있음" if filled else "없음",
+                    f"(받은 도메인 {len(domains)}개 중 {len(filled)}개)")
+              for a in d.get("answers") or []:
+                  print(f"  - {a['model_id']}: 답변 {a['answers']}, 출처를 인용한 답변 {a['cited_answers']}")
+
+
+          CALLS = [
+              ("/runs?language=ko", runs),
+              ("/categories?language=ko", categories),
+              (f"{CAT}/history?language=ko&weeks=104&top=10", history),
+              (f"{CAT}/matrix?language=ko", matrix),
+              (f"{CAT}/graph?language=ko", graph),
+              (f"{CAT}/citations?language=ko", citations),
+          ]
+
+
+          def main():
+              key = os.environ.get("GENRANK_API_KEY", "").strip()
+              if not key:
+                  sys.exit("GENRANK_API_KEY 시크릿이 비어 있습니다. API는 호출하지 않았습니다.")
+              failed = 0
+              for i, (path, summarize) in enumerate(CALLS):
+                  if i:
+                      time.sleep(7)
+                  print(f"\n=== {i + 1}) GET {path}", flush=True)
+                  try:
+                      status, headers, body = get(path, key)
+                  except OSError as e:
+                      print("연결 실패:", type(e).__name__)
+                      failed += 1
+                      continue
+                  print("상태코드:", status, "| X-Quota-Remaining:", headers.get("X-Quota-Remaining", "헤더 없음"))
+                  if headers.get("X-GenRank-Stale"):
+                      print("주의, 이전에 계산된 응답:", headers["X-GenRank-Stale"])
+                  try:
+                      data = json.loads(body)
+                      if status == 200:
+                          summarize(data)
+                      else:
+                          print("오류 코드:", data.get("code"))
+                          failed += 1
+                  except (ValueError, KeyError, TypeError, AttributeError) as e:
+                      print("응답 형식이 문서와 다름:", type(e).__name__, e)
+                      failed += 1
+                  if status in (401, 429):
+                      print("키 또는 한도 문제라서 남은 호출은 하지 않습니다.")
+                      break
+              print("\n데이터 출처: GenRank.com")
+              if failed:
+                  sys.exit(f"실패한 호출 {failed}개")
+
+
+          if __name__ == "__main__":
+              main()
+          PY
+          python3 "$RUNNER_TEMP/probe.py"
