@@ -1,0 +1,24 @@
+name: 게임 질문 답변 받아오기
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node scripts/genrank.mjs
+        env:
+          GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: genrank
+          path: data/genrank.json
+          retention-days: 3
