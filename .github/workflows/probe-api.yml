@@ -2,6 +2,10 @@ name: GenRank API 데이터 확인
 
 on:
   workflow_dispatch:
+    inputs:
+      category:
+        description: 카테고리 key
+        default: orgs-sports
 
 permissions: {}
 
@@ -13,13 +17,17 @@ jobs:
       - name: 6개 엔드포인트 호출 후 요약 출력
         env:
           GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
+          CATEGORY: ${{ inputs.category }}
         run: |
           cat > "$RUNNER_TEMP/probe.py" <<'PY'
-          import json, os, sys, time
+          import json, os, re, sys, time
           import urllib.error, urllib.request
 
           BASE = "https://www.genrank.com/api/v2"
-          CAT = "/categories/orgs-sports"
+          KEY = os.environ.get("CATEGORY") or "orgs-sports"
+          if not re.fullmatch(r"[a-z0-9-]+", KEY):
+              sys.exit("카테고리 key는 영문 소문자, 숫자, 하이픈만 쓸 수 있습니다.")
+          CAT = f"/categories/{KEY}"
 
 
           class NoRedirect(urllib.request.HTTPRedirectHandler):
@@ -67,6 +75,7 @@ jobs:
                   print("가장 오래된 week_start:", weeks[0]["week_start"])
                   print("가장 최근 week_start:", weeks[-1]["week_start"])
               print("methodology_version 종류:", sorted({str(w["methodology_version"]) for w in weeks}))
+              print("주차별 버전:", ", ".join(f"{w['week_start']}={w['methodology_version']}" for w in weeks))
 
 
           def matrix(d):
@@ -98,6 +107,8 @@ jobs:
               print("주차:", d["week_start"], "/ 인용 데이터가 있는 주차 수:", len(d["weeks"]))
               print("by_model 데이터:", "있음" if filled else "없음",
                     f"(받은 도메인 {len(domains)}개 중 {len(filled)}개)")
+              for x in domains[:5]:
+                  print(f"  - {x['domain']} ({x['type']}): 인용한 답변 {x['responses']}, 질문 {x['questions']}")
               for a in d.get("answers") or []:
                   print(f"  - {a['model_id']}: 답변 {a['answers']}, 출처를 인용한 답변 {a['cited_answers']}")
 
