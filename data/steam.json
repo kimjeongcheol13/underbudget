@@ -17,7 +17,8 @@
    "price": 2200,
    "full": 11000,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/220/library_600x900.jpg",
+   "before": 2200
   },
   "440": {
    "id": 440,
@@ -37,7 +38,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/440/library_600x900.jpg",
+   "before": null
   },
   "550": {
    "id": 550,
@@ -56,7 +58,8 @@
    "price": 2200,
    "full": 11000,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/550/library_600x900.jpg",
+   "before": 2200
   },
   "620": {
    "id": 620,
@@ -76,7 +79,8 @@
    "price": 2200,
    "full": 11000,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/620/library_600x900.jpg",
+   "before": 2200
   },
   "730": {
    "id": 730,
@@ -96,7 +100,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/730/library_600x900.jpg",
+   "before": null
   },
   "7670": {
    "id": 7670,
@@ -116,7 +121,8 @@
    "price": 4200,
    "full": 21000,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/7670/library_600x900.jpg",
+   "before": 4200
   },
   "22000": {
    "id": 22000,
@@ -135,7 +141,8 @@
    "price": 5110,
    "full": 15500,
    "off": 67,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22000/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/22000/library_600x900.jpg",
+   "before": 5110
   },
   "26800": {
    "id": 26800,
@@ -156,7 +163,8 @@
    "price": 16000,
    "full": 16000,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/26800/library_600x900.jpg",
+   "before": 16000
   },
   "57300": {
    "id": 57300,
@@ -177,7 +185,8 @@
    "price": 4300,
    "full": 21500,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57300/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/57300/library_600x900.jpg",
+   "before": 4300
   },
   "105600": {
    "id": 105600,
@@ -198,7 +207,8 @@
    "price": 5500,
    "full": 11000,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900.jpg",
+   "before": 5500
   },
   "200900": {
    "id": 200900,
@@ -219,7 +229,8 @@
    "price": 5280,
    "full": 16000,
    "off": 67,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/200900/library_600x900.jpg",
+   "before": 5280
   },
   "206440": {
    "id": 206440,
@@ -240,7 +251,8 @@
    "price": 2160,
    "full": 10800,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206440/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/206440/library_600x900.jpg",
+   "before": 2160
   },
   "210970": {
    "id": 210970,
@@ -260,7 +272,8 @@
    "price": 10750,
    "full": 43000,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/210970/library_600x900.jpg",
+   "before": 10750
   },
   "212680": {
    "id": 212680,
@@ -281,7 +294,8 @@
    "price": 3250,
    "full": 10500,
    "off": 69,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212680/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/212680/library_600x900.jpg",
+   "before": 3250
   },
   "219150": {
    "id": 219150,
@@ -301,7 +315,8 @@
    "price": 2200,
    "full": 11000,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219150/library_600x900.jpg",
+   "before": 2200
   },
   "219740": {
    "id": 219740,
@@ -322,7 +337,8 @@
    "price": 2620,
    "full": 10500,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219740/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/219740/library_600x900.jpg",
+   "before": 2620
   },
   "230410": {
    "id": 230410,
@@ -343,7 +359,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/library_600x900.jpg",
+   "before": null
   },
   "239030": {
    "id": 239030,
@@ -363,7 +380,8 @@
    "price": 5500,
    "full": 11000,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239030/library_600x900.jpg",
+   "before": 5500
   },
   "239350": {
    "id": 239350,
@@ -382,7 +400,8 @@
    "price": 4000,
    "full": 16000,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/239350/library_600x900.jpg",
+   "before": 4000
   },
   "250900": {
    "id": 250900,
@@ -401,7 +420,8 @@
    "price": 5110,
    "full": 15500,
    "off": 67,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/250900/library_600x900.jpg",
+   "before": 5110
   },
   "264710": {
    "id": 264710,
@@ -421,7 +441,8 @@
    "price": 8420,
    "full": 33700,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/264710/library_600x900.jpg",
+   "before": 8420
   },
   "268910": {
    "id": 268910,
@@ -441,7 +462,8 @@
    "price": 14700,
    "full": 21000,
    "off": 30,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900.jpg",
+   "before": 14700
   },
   "282140": {
    "id": 282140,
@@ -462,7 +484,8 @@
    "price": 6400,
    "full": 32000,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/282140/library_600x900.jpg",
+   "before": 6400
   },
   "289070": {
    "id": 289070,
@@ -481,7 +504,8 @@
    "price": 6500,
    "full": 65000,
    "off": 90,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/289070/library_600x900.jpg",
+   "before": 6500
   },
   "291550": {
    "id": 291550,
@@ -502,7 +526,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/291550/library_600x900.jpg",
+   "before": null
   },
   "292030": {
    "id": 292030,
@@ -521,7 +546,8 @@
    "price": 21960,
    "full": 54900,
    "off": 60,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg",
+   "before": 21960
   },
   "304430": {
    "id": 304430,
@@ -542,7 +568,8 @@
    "price": 2600,
    "full": 26000,
    "off": 90,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/304430/library_600x900.jpg",
+   "before": 2600
   },
   "322330": {
    "id": 322330,
@@ -563,7 +590,8 @@
    "price": 5110,
    "full": 15500,
    "off": 67,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/322330/library_600x900.jpg",
+   "before": 5110
   },
   "359550": {
    "id": 359550,
@@ -583,7 +611,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/359550/library_600x900.jpg",
+   "before": null
   },
   "367520": {
    "id": 367520,
@@ -604,7 +633,8 @@
    "price": 8250,
    "full": 16500,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900.jpg",
+   "before": 8250
   },
   "368370": {
    "id": 368370,
@@ -625,7 +655,8 @@
    "price": 5500,
    "full": 11000,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/368370/library_600x900.jpg",
+   "before": 5500
   },
   "383870": {
    "id": 383870,
@@ -645,7 +676,8 @@
    "price": 21500,
    "full": 21500,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/383870/library_600x900.jpg",
+   "before": 21500
   },
   "391220": {
    "id": 391220,
@@ -665,7 +697,8 @@
    "price": 3300,
    "full": 32990,
    "off": 90,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391220/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391220/library_600x900.jpg",
+   "before": 3300
   },
   "391540": {
    "id": 391540,
@@ -685,7 +718,8 @@
    "price": 2100,
    "full": 10500,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/391540/library_600x900.jpg",
+   "before": 2100
   },
   "413150": {
    "id": 413150,
@@ -706,7 +740,8 @@
    "price": 9600,
    "full": 16000,
    "off": 40,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/413150/library_600x900.jpg",
+   "before": 9600
   },
   "427520": {
    "id": 427520,
@@ -727,7 +762,8 @@
    "price": 40000,
    "full": 40000,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/427520/library_600x900.jpg",
+   "before": 40000
   },
   "489830": {
    "id": 489830,
@@ -746,7 +782,8 @@
    "price": 9000,
    "full": 45000,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/489830/library_600x900.jpg",
+   "before": 9000
   },
   "501300": {
    "id": 501300,
@@ -766,7 +803,8 @@
    "price": 6000,
    "full": 24000,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/501300/library_600x900.jpg",
+   "before": 6000
   },
   "504230": {
    "id": 504230,
@@ -787,7 +825,8 @@
    "price": 5370,
    "full": 21500,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/504230/library_600x900.jpg",
+   "before": 5370
   },
   "548430": {
    "id": 548430,
@@ -806,7 +845,8 @@
    "price": 9600,
    "full": 32000,
    "off": 70,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/library_600x900.jpg",
+   "before": 9600
   },
   "553850": {
    "id": 553850,
@@ -825,7 +865,8 @@
    "price": 33600,
    "full": 44800,
    "off": 25,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/553850/library_600x900.jpg",
+   "before": 33600
   },
   "568220": {
    "id": 568220,
@@ -845,7 +886,8 @@
    "price": 8840,
    "full": 26000,
    "off": 66,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568220/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/568220/library_600x900.jpg",
+   "before": 8840
   },
   "588650": {
    "id": 588650,
@@ -866,7 +908,8 @@
    "price": 12900,
    "full": 25800,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/588650/library_600x900.jpg",
+   "before": 12900
   },
   "590380": {
    "id": 590380,
@@ -887,7 +930,8 @@
    "price": 4800,
    "full": 15500,
    "off": 69,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/590380/library_600x900.jpg",
+   "before": 4800
   },
   "600090": {
    "id": 600090,
@@ -908,7 +952,8 @@
    "price": 1650,
    "full": 16500,
    "off": 90,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/600090/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/600090/library_600x900.jpg",
+   "before": 1650
   },
   "606150": {
    "id": 606150,
@@ -929,7 +974,8 @@
    "price": 2050,
    "full": 20500,
    "off": 90,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606150/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/606150/library_600x900.jpg",
+   "before": 2050
   },
   "632470": {
    "id": 632470,
@@ -948,7 +994,8 @@
    "price": 4100,
    "full": 41000,
    "off": 90,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/632470/library_600x900.jpg",
+   "before": 4100
   },
   "646570": {
    "id": 646570,
@@ -968,7 +1015,8 @@
    "price": 6750,
    "full": 27000,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/646570/library_600x900.jpg",
+   "before": 6750
   },
   "648800": {
    "id": 648800,
@@ -989,7 +1037,8 @@
    "price": 14070,
    "full": 21000,
    "off": 33,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/library_600x900.jpg",
+   "before": 14070
   },
   "653530": {
    "id": 653530,
@@ -1009,7 +1058,8 @@
    "price": 14400,
    "full": 21500,
    "off": 33,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/653530/library_600x900.jpg",
+   "before": 14400
   },
   "686060": {
    "id": 686060,
@@ -1030,7 +1080,8 @@
    "price": 22400,
    "full": 32000,
    "off": 30,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/library_600x900.jpg",
+   "before": 22400
   },
   "698780": {
    "id": 698780,
@@ -1051,7 +1102,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698780/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/698780/library_600x900.jpg",
+   "before": null
   },
   "702670": {
    "id": 702670,
@@ -1072,7 +1124,8 @@
    "price": 4000,
    "full": 16000,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/702670/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/702670/library_600x900.jpg",
+   "before": 4000
   },
   "728880": {
    "id": 728880,
@@ -1093,7 +1146,8 @@
    "price": 6500,
    "full": 26000,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/library_600x900.jpg",
+   "before": 6500
   },
   "736260": {
    "id": 736260,
@@ -1112,7 +1166,8 @@
    "price": 10850,
    "full": 15500,
    "off": 30,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/736260/library_600x900.jpg",
+   "before": 10850
   },
   "739630": {
    "id": 739630,
@@ -1133,7 +1188,8 @@
    "price": 15050,
    "full": 21500,
    "off": 30,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/library_600x900.jpg",
+   "before": 15050
   },
   "753420": {
    "id": 753420,
@@ -1153,7 +1209,8 @@
    "price": 5040,
    "full": 10500,
    "off": 52,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753420/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753420/library_600x900.jpg",
+   "before": 5040
   },
   "753640": {
    "id": 753640,
@@ -1173,7 +1230,8 @@
    "price": 14750,
    "full": 29500,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/753640/library_600x900.jpg",
+   "before": 14750
   },
   "892970": {
    "id": 892970,
@@ -1194,7 +1252,8 @@
    "price": 25600,
    "full": 32000,
    "off": 20,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/892970/library_600x900.jpg",
+   "before": 25600
   },
   "905340": {
    "id": 905340,
@@ -1214,7 +1273,8 @@
    "price": 2750,
    "full": 11000,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/905340/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/905340/library_600x900.jpg",
+   "before": 2750
   },
   "945360": {
    "id": 945360,
@@ -1233,7 +1293,8 @@
    "price": 3300,
    "full": 5500,
    "off": 40,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945360/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/945360/library_600x900.jpg",
+   "before": 3300
   },
   "1030840": {
    "id": 1030840,
@@ -1253,7 +1314,8 @@
    "price": 6750,
    "full": 45000,
    "off": 85,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030840/library_600x900.jpg",
+   "before": 6750
   },
   "1054490": {
    "id": 1054490,
@@ -1273,7 +1335,8 @@
    "price": 2150,
    "full": 21500,
    "off": 90,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054490/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1054490/library_600x900.jpg",
+   "before": 2150
   },
   "1055540": {
    "id": 1055540,
@@ -1293,7 +1356,8 @@
    "price": 4670,
    "full": 8500,
    "off": 45,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1055540/library_600x900.jpg",
+   "before": 4670
   },
   "1086940": {
    "id": 1086940,
@@ -1314,7 +1378,8 @@
    "price": 42900,
    "full": 66000,
    "off": 35,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg",
+   "before": 42900
   },
   "1091500": {
    "id": 1091500,
@@ -1333,7 +1398,8 @@
    "price": 19800,
    "full": 66000,
    "off": 70,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg",
+   "before": 19800
   },
   "1135690": {
    "id": 1135690,
@@ -1354,7 +1420,8 @@
    "price": 8200,
    "full": 20500,
    "off": 60,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135690/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1135690/library_600x900.jpg",
+   "before": 8200
   },
   "1145360": {
    "id": 1145360,
@@ -1375,7 +1442,8 @@
    "price": 6750,
    "full": 27000,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg",
+   "before": 6750
   },
   "1147560": {
    "id": 1147560,
@@ -1395,7 +1463,8 @@
    "price": 10250,
    "full": 20500,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147560/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1147560/library_600x900.jpg",
+   "before": 10250
   },
   "1151640": {
    "id": 1151640,
@@ -1416,7 +1485,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151640/library_600x900.jpg",
+   "before": null
   },
   "1172470": {
    "id": 1172470,
@@ -1437,7 +1507,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172470/library_600x900.jpg",
+   "before": null
   },
   "1174180": {
    "id": 1174180,
@@ -1457,7 +1528,8 @@
    "price": 18250,
    "full": 73000,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg",
+   "before": 18250
   },
   "1205520": {
    "id": 1205520,
@@ -1477,7 +1549,8 @@
    "price": 4970,
    "full": 19900,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1205520/library_600x900.jpg",
+   "before": 4970
   },
   "1222140": {
    "id": 1222140,
@@ -1497,7 +1570,8 @@
    "price": 4550,
    "full": 45500,
    "off": 90,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1222140/library_600x900.jpg",
+   "before": 4550
   },
   "1243830": {
    "id": 1243830,
@@ -1518,7 +1592,8 @@
    "price": 10250,
    "full": 41000,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1243830/library_600x900.jpg",
+   "before": 10250
   },
   "1244090": {
    "id": 1244090,
@@ -1539,7 +1614,8 @@
    "price": 18750,
    "full": 37500,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1244090/library_600x900.jpg",
+   "before": 18750
   },
   "1245620": {
    "id": 1245620,
@@ -1559,7 +1635,8 @@
    "price": 42120,
    "full": 64800,
    "off": 35,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg",
+   "before": 42120
   },
   "1256670": {
    "id": 1256670,
@@ -1580,7 +1657,8 @@
    "price": 10540,
    "full": 31000,
    "off": 66,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1256670/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1256670/library_600x900.jpg",
+   "before": 10540
   },
   "1260320": {
    "id": 1260320,
@@ -1601,7 +1679,8 @@
    "price": 15540,
    "full": 25900,
    "off": 40,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1260320/library_600x900.jpg",
+   "before": 15540
   },
   "1332010": {
    "id": 1332010,
@@ -1621,7 +1700,8 @@
    "price": 16000,
    "full": 32000,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1332010/library_600x900.jpg",
+   "before": 16000
   },
   "1426210": {
    "id": 1426210,
@@ -1641,7 +1721,8 @@
    "price": 8800,
    "full": 44000,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1426210/library_600x900.jpg",
+   "before": 8800
   },
   "1462040": {
    "id": 1462040,
@@ -1662,7 +1743,8 @@
    "price": 8960,
    "full": 49800,
    "off": 82,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/library_600x900.jpg",
+   "before": 8960
   },
   "1478500": {
    "id": 1478500,
@@ -1681,7 +1763,8 @@
    "price": 16350,
    "full": 21800,
    "off": 25,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/library_600x900.jpg",
+   "before": 16350
   },
   "1490610": {
    "id": 1490610,
@@ -1701,7 +1784,8 @@
    "price": 15300,
    "full": 25500,
    "off": 40,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490610/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1490610/library_600x900.jpg",
+   "before": 15300
   },
   "1497440": {
    "id": 1497440,
@@ -1721,7 +1805,8 @@
    "price": 11800,
    "full": 29500,
    "off": 60,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497440/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1497440/library_600x900.jpg",
+   "before": 11800
   },
   "1551360": {
    "id": 1551360,
@@ -1742,7 +1827,8 @@
    "price": 23960,
    "full": 59900,
    "off": 60,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/library_600x900.jpg",
+   "before": 23960
   },
   "1562700": {
    "id": 1562700,
@@ -1763,7 +1849,8 @@
    "price": 10070,
    "full": 15500,
    "off": 35,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562700/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1562700/library_600x900.jpg",
+   "before": 10070
   },
   "1569580": {
    "id": 1569580,
@@ -1784,7 +1871,8 @@
    "price": 16000,
    "full": 32000,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/library_600x900.jpg",
+   "before": 16000
   },
   "1578650": {
    "id": 1578650,
@@ -1805,7 +1893,8 @@
    "price": 2250,
    "full": 22500,
    "off": 90,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578650/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1578650/library_600x900.jpg",
+   "before": 2250
   },
   "1588550": {
    "id": 1588550,
@@ -1826,7 +1915,8 @@
    "price": 21120,
    "full": 32000,
    "off": 34,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1588550/library_600x900.jpg",
+   "before": 21120
   },
   "1593500": {
    "id": 1593500,
@@ -1847,7 +1937,8 @@
    "price": 21120,
    "full": 52800,
    "off": 60,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1593500/library_600x900.jpg",
+   "before": 21120
   },
   "1594940": {
    "id": 1594940,
@@ -1868,7 +1959,8 @@
    "price": 15050,
    "full": 21500,
    "off": 30,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594940/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1594940/library_600x900.jpg",
+   "before": 15050
   },
   "1599600": {
    "id": 1599600,
@@ -1889,7 +1981,8 @@
    "price": 5370,
    "full": 21500,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599600/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1599600/library_600x900.jpg",
+   "before": 5370
   },
   "1623730": {
    "id": 1623730,
@@ -1910,7 +2003,8 @@
    "price": 22400,
    "full": 32000,
    "off": 30,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/library_600x900.jpg",
+   "before": 22400
   },
   "1657630": {
    "id": 1657630,
@@ -1931,7 +2025,8 @@
    "price": 17600,
    "full": 32000,
    "off": 45,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1657630/library_600x900.jpg",
+   "before": 17600
   },
   "1687950": {
    "id": 1687950,
@@ -1950,7 +2045,8 @@
    "price": 20940,
    "full": 69800,
    "off": 70,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1687950/library_600x900.jpg",
+   "before": 20940
   },
   "1771300": {
    "id": 1771300,
@@ -1971,7 +2067,8 @@
    "price": 18240,
    "full": 60800,
    "off": 70,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/library_600x900.jpg",
+   "before": 18240
   },
   "1794680": {
    "id": 1794680,
@@ -1992,7 +2089,8 @@
    "price": 3750,
    "full": 5000,
    "off": 25,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1794680/library_600x900.jpg",
+   "before": 3750
   },
   "1850510": {
    "id": 1850510,
@@ -2013,7 +2111,8 @@
    "price": 27920,
    "full": 69800,
    "off": 60,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850510/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1850510/library_600x900.jpg",
+   "before": 27920
   },
   "1868140": {
    "id": 1868140,
@@ -2034,7 +2133,8 @@
    "price": 12000,
    "full": 24000,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1868140/library_600x900.jpg",
+   "before": 12000
   },
   "1875580": {
    "id": 1875580,
@@ -2054,7 +2154,8 @@
    "price": 16800,
    "full": 21000,
    "off": 20,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875580/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1875580/library_600x900.jpg",
+   "before": 16800
   },
   "1888930": {
    "id": 1888930,
@@ -2074,7 +2175,8 @@
    "price": 31400,
    "full": 62800,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1888930/library_600x900.jpg",
+   "before": 31400
   },
   "1903340": {
    "id": 1903340,
@@ -2094,7 +2196,8 @@
    "price": 38360,
    "full": 54800,
    "off": 30,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/library_600x900.jpg",
+   "before": 38360
   },
   "1942280": {
    "id": 1942280,
@@ -2115,7 +2218,8 @@
    "price": 3360,
    "full": 5600,
    "off": 40,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1942280/library_600x900.jpg",
+   "before": 3360
   },
   "1958220": {
    "id": 1958220,
@@ -2136,7 +2240,8 @@
    "price": 19900,
    "full": 39800,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1958220/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1958220/library_600x900.jpg",
+   "before": 19900
   },
   "1966720": {
    "id": 1966720,
@@ -2157,7 +2262,8 @@
    "price": 11000,
    "full": 11000,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1966720/library_600x900.jpg",
+   "before": 11000
   },
   "2001120": {
    "id": 2001120,
@@ -2177,7 +2283,8 @@
    "price": 33600,
    "full": 56000,
    "off": 40,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/library_600x900.jpg",
+   "before": 33600
   },
   "2019300": {
    "id": 2019300,
@@ -2198,7 +2305,8 @@
    "price": 3300,
    "full": 16500,
    "off": 80,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019300/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2019300/library_600x900.jpg",
+   "before": 3300
   },
   "2050650": {
    "id": 2050650,
@@ -2218,7 +2326,8 @@
    "price": 12450,
    "full": 49800,
    "off": 75,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/library_600x900.jpg",
+   "before": 12450
   },
   "2052300": {
    "id": 2052300,
@@ -2259,7 +2368,8 @@
    "price": 22900,
    "full": 81790,
    "off": 72,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/library_600x900.jpg",
+   "before": 22900
   },
   "2133760": {
    "id": 2133760,
@@ -2280,7 +2390,8 @@
    "price": 12900,
    "full": 21500,
    "off": 40,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2133760/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2133760/library_600x900.jpg",
+   "before": 12900
   },
   "2199080": {
    "id": 2199080,
@@ -2301,7 +2412,8 @@
    "price": 36000,
    "full": 45000,
    "off": 20,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199080/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2199080/library_600x900.jpg",
+   "before": 36000
   },
   "2215430": {
    "id": 2215430,
@@ -2321,7 +2433,8 @@
    "price": 31400,
    "full": 62800,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/library_600x900.jpg",
+   "before": 31400
   },
   "2246340": {
    "id": 2246340,
@@ -2342,7 +2455,8 @@
    "price": 34350,
    "full": 45800,
    "off": 25,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/library_600x900.jpg",
+   "before": 34350
   },
   "2350790": {
    "id": 2350790,
@@ -2363,7 +2477,8 @@
    "price": 20800,
    "full": 32000,
    "off": 35,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2350790/library_600x900.jpg",
+   "before": 20800
   },
   "2379780": {
    "id": 2379780,
@@ -2384,7 +2499,8 @@
    "price": 13200,
    "full": 16500,
    "off": 20,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/library_600x900.jpg",
+   "before": 13200
   },
   "2436940": {
    "id": 2436940,
@@ -2405,7 +2521,8 @@
    "price": 14250,
    "full": 19000,
    "off": 25,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2436940/library_600x900.jpg",
+   "before": 14250
   },
   "2444750": {
    "id": 2444750,
@@ -2426,7 +2543,8 @@
    "price": 18900,
    "full": 27000,
    "off": 30,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2444750/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2444750/library_600x900.jpg",
+   "before": 18900
   },
   "2483190": {
    "id": 2483190,
@@ -2447,7 +2565,8 @@
    "price": 59850,
    "full": 79800,
    "off": 25,
-   "tall": null
+   "tall": null,
+   "before": 59850
   },
   "2524200": {
    "id": 2524200,
@@ -2468,7 +2587,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524200/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2524200/library_600x900.jpg",
+   "before": null
   },
   "2524850": {
    "id": 2524850,
@@ -2488,7 +2608,8 @@
    "price": 18740,
    "full": 24990,
    "off": 25,
-   "tall": null
+   "tall": null,
+   "before": 18740
   },
   "2585890": {
    "id": 2585890,
@@ -2508,7 +2629,8 @@
    "price": 20250,
    "full": 27000,
    "off": 25,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585890/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2585890/library_600x900.jpg",
+   "before": 20250
   },
   "2676840": {
    "id": 2676840,
@@ -2528,7 +2650,8 @@
    "price": 5460,
    "full": 7800,
    "off": 30,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2676840/library_600x900.jpg",
+   "before": 5460
   },
   "2707870": {
    "id": 2707870,
@@ -2548,7 +2671,8 @@
    "price": 13500,
    "full": 27000,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707870/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707870/library_600x900.jpg",
+   "before": 13500
   },
   "2707930": {
    "id": 2707930,
@@ -2569,7 +2693,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707930/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2707930/library_600x900.jpg",
+   "before": null
   },
   "3093160": {
    "id": 3093160,
@@ -2590,7 +2715,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3093160/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3093160/library_600x900.jpg",
+   "before": null
   },
   "3097300": {
    "id": 3097300,
@@ -2611,7 +2737,8 @@
    "price": 7120,
    "full": 8900,
    "off": 20,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3097300/library_600x900.jpg",
+   "before": 7120
   },
   "3201730": {
    "id": 3201730,
@@ -2632,7 +2759,8 @@
    "price": 17200,
    "full": 21500,
    "off": 20,
-   "tall": null
+   "tall": null,
+   "before": 17200
   },
   "3240220": {
    "id": 3240220,
@@ -2653,7 +2781,8 @@
    "price": 18390,
    "full": 36790,
    "off": 50,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/library_600x900.jpg",
+   "before": 18390
   },
   "3241660": {
    "id": 3241660,
@@ -2673,7 +2802,8 @@
    "price": 6950,
    "full": 10700,
    "off": 35,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3241660/library_600x900.jpg",
+   "before": 6950
   },
   "3321460": {
    "id": 3321460,
@@ -2693,7 +2823,8 @@
    "price": 63840,
    "full": 79800,
    "off": 20,
-   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/library_600x900.jpg"
+   "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/library_600x900.jpg",
+   "before": 63840
   },
   "3333250": {
    "id": 3333250,
@@ -2714,7 +2845,8 @@
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3333250/library_600x900.jpg",
    "price": 8800,
    "full": 16000,
-   "off": 45
+   "off": 45,
+   "before": 8800
   },
   "3527290": {
    "id": 3527290,
@@ -2735,7 +2867,8 @@
    "price": 5210,
    "full": 8400,
    "off": 38,
-   "tall": null
+   "tall": null,
+   "before": 5210
   },
   "3863810": {
    "id": 3863810,
@@ -2756,7 +2889,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": null
+   "tall": null,
+   "before": null
   },
   "3885770": {
    "id": 3885770,
@@ -2777,7 +2911,8 @@
    "price": 10620,
    "full": 12500,
    "off": 15,
-   "tall": null
+   "tall": null,
+   "before": 10620
   },
   "3985130": {
    "id": 3985130,
@@ -2797,7 +2932,8 @@
    "price": 1120,
    "full": 5600,
    "off": 80,
-   "tall": null
+   "tall": null,
+   "before": 1120
   },
   "4001890": {
    "id": 4001890,
@@ -2818,7 +2954,8 @@
    "price": 5210,
    "full": 8400,
    "off": 38,
-   "tall": null
+   "tall": null,
+   "before": 5210
   },
   "4019220": {
    "id": 4019220,
@@ -2838,7 +2975,8 @@
    "price": 12800,
    "full": 16000,
    "off": 20,
-   "tall": null
+   "tall": null,
+   "before": 12800
   },
   "4079320": {
    "id": 4079320,
@@ -2859,7 +2997,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": null
+   "tall": null,
+   "before": null
   },
   "4667260": {
    "id": 4667260,
@@ -2880,7 +3019,8 @@
    "price": 8900,
    "full": 8900,
    "off": 0,
-   "tall": null
+   "tall": null,
+   "before": 8900
   },
   "4704690": {
    "id": 4704690,
@@ -2899,7 +3039,8 @@
    "price": 3930,
    "full": 6550,
    "off": 40,
-   "tall": null
+   "tall": null,
+   "before": 3930
   },
   "5281610": {
    "id": 5281610,
@@ -2920,7 +3061,8 @@
    "price": null,
    "full": null,
    "off": 0,
-   "tall": null
+   "tall": null,
+   "before": null
   },
   "5554860": {
    "id": 5554860,
@@ -2941,7 +3083,8 @@
    "price": 4900,
    "full": 4900,
    "off": 0,
-   "tall": null
+   "tall": null,
+   "before": 4900
   },
   "5662330": {
    "id": 5662330,
@@ -2962,9 +3105,10 @@
    "tall": null,
    "price": null,
    "full": null,
-   "off": 0
+   "off": 0,
+   "before": null
   }
  },
- "dateBefore": null,
- "date": "2026-12-21"
+ "dateBefore": "2026-12-21",
+ "date": "2026-12-22"
 }
