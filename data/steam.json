@@ -227,7 +227,7 @@
    "out": "2013년 11월 8일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/library_600x900.jpg",
-   "before": null,
+   "before": 17750,
    "price": 17750,
    "full": 26500,
    "off": 33
@@ -377,7 +377,7 @@
    "out": "2013년 5월 1일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/224760/library_600x900.jpg",
-   "before": null,
+   "before": 5250,
    "price": 5250,
    "full": 10500,
    "off": 50
@@ -608,7 +608,7 @@
    "out": "2018년 10월 17일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/294100/library_600x900.jpg",
-   "before": null,
+   "before": 30000,
    "price": 30000,
    "full": 37500,
    "off": 20
@@ -908,7 +908,7 @@
    "out": "2020년 3월 23일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/library_600x900.jpg",
-   "before": null,
+   "before": 16750,
    "price": 16750,
    "full": 67000,
    "off": 75
@@ -1335,7 +1335,7 @@
    "out": "2024년 5월 9일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/813230/library_600x900.jpg",
-   "before": null,
+   "before": 17500,
    "price": 17500,
    "full": 25000,
    "off": 30
@@ -1355,7 +1355,7 @@
    "out": "2019년 3월 12일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/844590/library_600x900.jpg",
-   "before": null,
+   "before": 5120,
    "price": 5120,
    "full": 20500,
    "off": 75
@@ -1567,7 +1567,7 @@
    "out": "2025년 9월 25일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/library_600x900.jpg",
-   "before": null,
+   "before": 19200,
    "price": 19200,
    "full": 32000,
    "off": 40
@@ -1654,7 +1654,7 @@
    "out": "2022년 9월 12일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1155970/library_600x900.jpg",
-   "before": null,
+   "before": 2870,
    "price": 2870,
    "full": 11500,
    "off": 75
@@ -1870,7 +1870,7 @@
    "out": "2021년 9월 3일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1301390/library_600x900.jpg",
-   "before": null,
+   "before": 10250,
    "price": 10250,
    "full": 20500,
    "off": 50
@@ -1934,7 +1934,7 @@
    "out": "2022년 4월 28일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1455840/library_600x900.jpg",
-   "before": null,
+   "before": 9420,
    "price": 9420,
    "full": 14500,
    "off": 35
@@ -1978,7 +1978,7 @@
    "out": "2021년 8월 16일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466640/library_600x900.jpg",
-   "before": null,
+   "before": 4060,
    "price": 4060,
    "full": 20300,
    "off": 80
@@ -2238,7 +2238,7 @@
    "out": "2024년 8월 27일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1621690/library_600x900.jpg",
-   "before": null,
+   "before": 12900,
    "price": 12900,
    "full": 21500,
    "off": 40
@@ -2303,7 +2303,7 @@
    "out": "2024년 5월 9일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1675830/library_600x900.jpg",
-   "before": null,
+   "before": 10750,
    "price": 10750,
    "full": 21500,
    "off": 50
@@ -2324,7 +2324,7 @@
    "out": "2022년 10월 13일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1677770/library_600x900.jpg",
-   "before": null,
+   "before": 9220,
    "price": 9220,
    "full": 20500,
    "off": 55
@@ -2711,7 +2711,7 @@
    "out": "2024년 9월 23일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2198150/library_600x900.jpg",
-   "before": null,
+   "before": 11550,
    "price": 11550,
    "full": 16500,
    "off": 30
@@ -2971,7 +2971,7 @@
    "out": "2024년 9월 12일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2644470/library_600x900.jpg",
-   "before": null,
+   "before": 6930,
    "price": 6930,
    "full": 9900,
    "off": 30
@@ -2993,7 +2993,7 @@
    "out": "2025년 7월 29일",
    "soon": false,
    "tall": null,
-   "before": null,
+   "before": 27840,
    "price": 27840,
    "full": 34800,
    "off": 20
@@ -3079,7 +3079,7 @@
    "out": "2025년 10월 23일",
    "soon": false,
    "tall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2968420/library_600x900.jpg",
-   "before": null,
+   "before": 20250,
    "price": 20250,
    "full": 27000,
    "off": 25
@@ -3404,7 +3404,7 @@
    "out": "2026년 10월 28일",
    "soon": false,
    "tall": null,
-   "before": null,
+   "before": 69800,
    "price": 69800,
    "full": 69800,
    "off": 0
@@ -3599,12 +3599,12 @@
    "out": "2026년 12월 24일",
    "soon": false,
    "tall": null,
-   "before": null,
+   "before": 5460,
    "price": 5460,
    "full": 8400,
    "off": 35
   }
  },
- "dateBefore": "2026-12-26",
- "date": "2026-12-27"
+ "dateBefore": "2026-12-27",
+ "date": "2026-12-28"
 }
